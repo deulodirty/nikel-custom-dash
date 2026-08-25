@@ -23,17 +23,28 @@ const GREEN = "#31a26b";
 
 // ─── Data ────────────────────────────────────────────────────────────────────
 const USER = {
-  name: "Fabio Di Costa",
+  name: "Teresita Karina Di Costa",
   balance: 148.27,
-  iban: "DE25 1001 0001 0700 5000 020151",
+  iban: "DE41 1001 0700 5000 0220 94",
   bic: "FPEGDEB2XXX",
   bankName: "Nickel Bank",
   adresse: "Marktplatz 4, 55130 Mainz, Deutschland",
   bankleitzahl: "1001",
   filialcode: "0700",
-  kontonummer: "5000020151",
+  kontonummer: "5000080911",
   pruefziffer: "90",
 };
+
+// Name: Teresita Karina Di Costa
+
+// IBAN:DE41100107005000022094
+
+// BIC : FPEGDEB2XXX
+
+// Bank name: nickel Bank
+
+// Address: Marktplatz 4
+// 55130 Mainz
 
 interface TxItem {
   id: number;
@@ -48,23 +59,23 @@ interface TxGroup {
   date: string;
   items: TxItem[];
 }
-
 const TRANSACTIONS: TxGroup[] = [
   {
-    date: "Freitag, 03. Juli",
+    date: "Samstag, 08. August",
     items: [
       {
         id: 1,
-        initials: "FC",
-        name: "Fabio Di Costa",
+        initials: "TK",
+        name: "Teresita K. Di Costa",
         time: "10:40",
         desc: "Überweisung an externes Konto",
         amount: -2.0,
       },
     ],
   },
+
   {
-    date: "Montag, 29. Juni",
+    date: "Freitag, 21. August",
     items: [
       {
         id: 2,
@@ -76,8 +87,9 @@ const TRANSACTIONS: TxGroup[] = [
       },
     ],
   },
+
   {
-    date: "Mittwoch, 17. Juni",
+    date: "Montag, 17. August",
     items: [
       {
         id: 3,
@@ -97,8 +109,9 @@ const TRANSACTIONS: TxGroup[] = [
       },
     ],
   },
+
   {
-    date: "Mittwoch, 3. Juni",
+    date: "Montag, 03. August",
     items: [
       {
         id: 5,
