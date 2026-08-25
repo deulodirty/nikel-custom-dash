@@ -24,7 +24,7 @@ const GREEN = "#31a26b";
 // ─── Data ────────────────────────────────────────────────────────────────────
 const USER = {
   name: "Teresita Karina Di Costa",
-  balance: 148.27,
+  balance: 190.81,
   iban: "DE41 1001 0700 5000 0220 94",
   bic: "FPEGDEB2XXX",
   bankName: "Nickel Bank",
@@ -69,7 +69,7 @@ const TRANSACTIONS: TxGroup[] = [
         name: "Teresita K. Di Costa",
         time: "10:40",
         desc: "Überweisung an externes Konto",
-        amount: -2.0,
+        amount: 40.0,
       },
     ],
   },
