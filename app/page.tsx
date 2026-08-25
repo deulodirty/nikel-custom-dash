@@ -31,7 +31,7 @@ const USER = {
   adresse: "Marktplatz 4, 55130 Mainz, Deutschland",
   bankleitzahl: "1001",
   filialcode: "0700",
-  kontonummer: "5000080911",
+  kontonummer: "5000022094",
   pruefziffer: "90",
 };
 
@@ -61,7 +61,7 @@ interface TxGroup {
 }
 const TRANSACTIONS: TxGroup[] = [
   {
-    date: "Samstag, 08. August",
+    date: "Dienstag, 25. August",
     items: [
       {
         id: 1,
