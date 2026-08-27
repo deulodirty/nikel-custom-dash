@@ -24,7 +24,7 @@ const GREEN = "#31a26b";
 // ─── Data ────────────────────────────────────────────────────────────────────
 const USER = {
   name: "Teresita Karina Di Costa",
-  balance: 190.81,
+  balance: 169.29,
   iban: "DE41 1001 0700 5000 0220 94",
   bic: "FPEGDEB2XXX",
   bankName: "Nickel Bank",
@@ -60,6 +60,20 @@ interface TxGroup {
   items: TxItem[];
 }
 const TRANSACTIONS: TxGroup[] = [
+  {
+    date: "Donnerstag, 27. August",
+    items: [
+      {
+        id: 1,
+        initials: "SD",
+        name: "Scheider",
+        time: "18:17",
+        desc: "Hande.GmbH&Co",
+        amount: -21.52,
+      },
+    ],
+  },
+
   {
     date: "Dienstag, 25. August",
     items: [
