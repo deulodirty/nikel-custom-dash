@@ -24,7 +24,7 @@ const GREEN = "#31a26b";
 // ─── Data ────────────────────────────────────────────────────────────────────
 const USER = {
   name: "Teresita Karina Di Costa",
-  balance: 169.29,
+  balance: 169.29 + 500 - 170.45 - 220, // recalculated
   iban: "DE41 1001 0700 5000 0220 94",
   bic: "FPEGDEB2XXX",
   bankName: "Nickel Bank",
@@ -60,6 +60,45 @@ interface TxGroup {
   items: TxItem[];
 }
 const TRANSACTIONS: TxGroup[] = [
+  {
+    date: "Donnerstag, 10. Dezember 2026",
+    items: [
+      {
+        id: 8,
+        initials: "RE",
+        name: "Rewe",
+        time: "14:22",
+        desc: "Wocheneinkauf - Rewe",
+        amount: -220.0,
+      },
+    ],
+  },
+  {
+    date: "Dienstag, 8. Dezember 2026",
+    items: [
+      {
+        id: 7,
+        initials: "ED",
+        name: "Edeka",
+        time: "11:05",
+        desc: "Lebensmittel - Edeka",
+        amount: -170.45,
+      },
+    ],
+  },
+  {
+    date: "Montag, 7. Dezember 2026",
+    items: [
+      {
+        id: 6,
+        initials: "CR",
+        name: "Gutschrift",
+        time: "09:30",
+        desc: "Überweisung erhalten",
+        amount: 500.0,
+      },
+    ],
+  },
   {
     date: "Donnerstag, 27. August",
     items: [
@@ -144,9 +183,9 @@ function fmtAmount(n: number, showSign = false) {
   const abs = Math.abs(n).toFixed(2).replace(".", ",");
   const parts = abs.split(",");
   parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ".");
-  const formatted = parts.join(",") + " €";
+  const formatted = parts.join(",") + " €";
   if (showSign && n > 0) return "+ " + formatted;
-  if (n < 0) return "– " + formatted;
+  if (n < 0) return "– " + formatted;
   return formatted;
 }
 
